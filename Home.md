@@ -1,6 +1,6 @@
 
-## Welcome, Azure Network Security community!
-&nbsp;
+## Welcome, Azure Network Security community!  
+
 Azure network security is a set of native services that can be leveraged to secure cloud and hybrid networks using the [Zero Trust approach](https://docs.microsoft.com/en-us/azure/security/fundamentals/network-best-practices#adopt-a-zero-trust-approach). 
 
 This community will provide information on Azure Network Security artifacts that can improve your security posture: concepts, templates, workbooks, updates etc. The primary tools we will cover here are Azure Firewall and Firewall Manager, Azure DDoS Protection, and Azure Web Application Firewall.  
@@ -29,7 +29,7 @@ Get updated about changes by following our GitHub repository. Simply click the W
 ## Contributing to the Network Security community
 This section provides some insight into and how to contribute to the Azure Network Security GitHub Community. This project welcomes contributions and suggestions. However, most contributions require you to agree to a Contributor License Agreement (CLA) declaring that you have the right to, and actually do, grant us the rights to use your contribution. For details, please visit https://cla.microsoft.com.  
 
-
+&nbsp;
 ### What to contribute
 
 Network security artifacts that improve the overall customer experience in the Azure Network is welcome. ARM Templates, Monitoring workbooks, LogicApp Playbooks, Azure Policy Definitions, PowerShell scripts and automation artifacts are encouraged for submission. 
@@ -48,7 +48,7 @@ Templates to be submitted for review should generally follow these guidelines:
 1. Document in a readme.md file some information on what your artifact will do and provide dependency information if required
 2. Please provide an ARM template that can be deployed with a click using the [**Deploy to Azure**](https://docs.microsoft.com/en-us/azure/azure-resource-manager/templates/deploy-to-azure-button) button. Make sure to include the button as a clickable link to the deployment in your readme.md.
                    ![Deploy to azure](https://github.com/Azure/Azure-Network-Security/blob/master/media/Cross-Product/deploy-to-azure.svg)  
-3. Please make sure your template is generalized, which means that environment-specific information, such as resource group names, locations, storage account names, or subscription IDs should either be provided by the customer, or dynamically generated during the deployment.
+3. Please make sure your template is generalized, which means that environment-specific information, such as resource group names, locations, storage account names, or subscription IDs should either be provided by the customer, or dynamically generated during the deployment.  
 &nbsp;
 
 ### How to contribute
@@ -66,5 +66,6 @@ There are other channels for valuable feedback where you can engage and provide 
 | General product information, Q&A, Blogs| Join in our [Azure Network Security TechCommunity conversations](https://techcommunity.microsoft.com/t5/azure-network-security/bg-p/AzureNetworkSecurityBlog)|
 | Report content you would like to see in this repo| File a new GitHub Feature request issue [using our template](https://github.com/Azure/Azure-Network-Security/issues/new?assignees=&labels=&template=feature_request.md&title=) |
 | Report content bugs for content in this repo / contribution bugs| File a new GitHub Issue using our [Bug template](https://github.com/Azure/Azure-Network-Security/issues/new?assignees=&labels=&template=bug_report.md&title=) |
+| Product support request| Submit a product support request in [Azure support center](https://azure.microsoft.com/en-gb/support/options/)  |
 
 
