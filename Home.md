@@ -1,4 +1,6 @@
+
 ## Welcome, Azure Network Security community!
+
 
 
 Azure network security is a set of native services meant to secure cloud and hybrid networks using the Zero Trust approach. This community will provide information on Azure Network Security artifacts: concepts, templates, designs, updates etc. The primary tools we will cover here are Azure Firewall and Firewall Manager, Azure DDoS Protection, and Azure WAF. 
@@ -6,11 +8,14 @@ Azure network security is a set of native services meant to secure cloud and hyb
 Naturally while we are concentrating on these core services, that does not mean others will not be discussed. Quite the opposite, in fact. Building a secure Azure network can involve a vast array of resources. Expect attention to also be paid to Azure Bastion, Network Watcher, NSGs, as well as core networking components ranging from Route Tables to Virtual WAN.
 
 
+
 ## Track all changes and stay updated
 
 Get updated about changes by following our GitHub repository. Simply click the Watch button in the upper right corner and select what changes you want to be informed about.
 
+
 ![track for updates](https://github.com/Azure/Azure-Network-Security/blob/master/media/Cross-Product/watch-for-update.png)
+
 
 
 ## Contributing to the Network Security community
@@ -18,6 +23,7 @@ This section covers all aspects about what and how to contribute to the Azure Se
 
 
 ### What to contribute
+
 
 Network security artifacts that improve the overall customer experience in the Azure Network is welcome. ARM Templates, LogicApp Playbooks, Azure Policy Definitions, PowerShell scripts and automation artifacts are encouraged for submission.
 
