@@ -64,7 +64,7 @@ There are other channels for valuable feedback where you can engage and provide 
 | What you are looking for | Where you can go|
 | :------------------| :-------------------------------------|
 | General product information, Q&A, Blogs| Join in our [Azure Network Security TechCommunity conversations](https://techcommunity.microsoft.com/t5/azure-network-security/bg-p/AzureNetworkSecurityBlog)|
-| Report content you would like to see in this repo| File a new GitHub issue [using our template](https://github.com/Azure/Azure-Network-Security/issues/new/choose) |
-| Report content bugs for content in this repo / contribution bugs| File a new GitHub Issue using our Bug template |
+| Report content you would like to see in this repo| File a new GitHub Feature request issue [using our template](https://github.com/Azure/Azure-Network-Security/issues/new?assignees=&labels=&template=feature_request.md&title=) |
+| Report content bugs for content in this repo / contribution bugs| File a new GitHub Issue using our [Bug template](https://github.com/Azure/Azure-Network-Security/issues/new?assignees=&labels=&template=bug_report.md&title=) |
 
 
