@@ -1,5 +1,12 @@
 
 ## Welcome, Azure Network Security community!  
+&nbsp;
+
+<p align="center">
+ <img src="https://github.com/Azure/Azure-Network-Security/blob/master/media/Cross-Product/Net-Security-logo.png"> 
+</p>
+
+&nbsp;
 
 Azure network security is a set of native services that can be leveraged to secure cloud and hybrid networks using the [Zero Trust approach](https://docs.microsoft.com/en-us/azure/security/fundamentals/network-best-practices#adopt-a-zero-trust-approach). 
 
@@ -16,7 +23,9 @@ The Azure Network security GitHub community provides a forum for community membe
 Get updated about changes by following our GitHub repository. Simply click the Watch button in the upper right corner and select what changes you want to be informed about.
 &nbsp;
 
-![track for updates](https://github.com/Azure/Azure-Network-Security/blob/master/media/Cross-Product/watch-for-update.png)  
+<p align="center">
+ <img src="https://github.com/Azure/Azure-Network-Security/blob/master/media/Cross-Product/watch-for-update.png">
+</p>
 &nbsp;
 
 ### Documentation
@@ -40,9 +49,8 @@ Network security artifacts that improve the overall customer experience in the A
 | Deployment templates | Sample templates for different scenarios | [Get Started! Create a deployment template](https://docs.microsoft.com/en-us/azure/azure-resource-manager/templates/quickstart-create-templates-use-the-portal) |
 | Security Policies    | Create policies for role based permissions and access control |[Creating custom security policies](https://docs.microsoft.com/en-us/azure/security-center/custom-security-policies) What is [Azure Policy](https://docs.microsoft.com/en-us/azure/governance/policy/) |  
 
+&nbsp;
 
-&nbsp;
-&nbsp;
 Templates to be submitted for review should generally follow these guidelines:
 
 1. Document in a readme.md file some information on what your artifact will do and provide dependency information if required
