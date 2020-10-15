@@ -41,7 +41,7 @@ This section provides some insight into and how to contribute to the Azure Netwo
 &nbsp;
 ### What to contribute
 
-Network security artifacts that improve the overall customer experience in the Azure Network is welcome. ARM Templates, Monitoring workbooks, LogicApp Playbooks, Azure Policy Definitions, PowerShell scripts and automation artifacts are encouraged for submission. 
+Network security artifacts that improve the overall customer experience in the Azure Network is welcome. ARM Templates, Monitoring workbooks, LogicApp Playbooks, Azure Policy Definitions, PowerShell scripts and automation artifacts are encouraged for submission.  
 
 
 | Contribution        | Purpose                                  | Get Started                        |
