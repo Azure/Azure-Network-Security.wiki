@@ -1,7 +1,7 @@
 # What's new in the Azure Network Security GitHub community?  
 
 
-This page is a timeline of useful automation artifacts that have recently been added to the Azure Network security repository.  
+This page is a timeline of useful automation artifacts that have recently been added to the Azure Network security repository. For blog posts relating to Azure Network security, please visit the [Azure Network Security Blog](https://techcommunity.microsoft.com/t5/azure-network-security/bg-p/AzureNetworkSecurityBlog) 
 &nbsp;
 
 ## Acknowledgements
