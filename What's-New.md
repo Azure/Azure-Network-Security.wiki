@@ -9,14 +9,16 @@ This page is a timeline of useful automation artifacts that have recently been a
 Thank you to all contributors for submitting samples and sharing your artifacts to improve the Azure Network security experience.  
 &nbsp;
 
-## Recent additions
+## Recent additions  
 
 Find the latest additions, best practices and interesting techniques, in the table below. Ordered by date.  
 
+&nbsp;
 
 
 | Artifact	| Description	| Author	| Date |
 | :------------------| :-------------------------------------| :-------------------------------------|:-------------------------------------|  
+|||||
 | [DDoS Mitigation Alert Enrichment](https://github.com/Azure/Azure-Network-Security/tree/master/Azure%20DDoS%20Protection/DDoS%20Mitigation%20Alert%20Enrichment)| Deploy this template for enriched DDoS mitigation alert: Azure Monitor alert rule, action group, and Logic App| [Anthony Roman](https://github.com/anthony-roman)| 11/24/2020|
 | [List port status via Azure Resource Graph Query](https://github.com/Azure/Azure-Network-Security/tree/master/Cross%20Product/NetSec%20Queries/Listing%20Ports%20Allowed%20and%20Denied%20on%20NSGs)| Query to quickly identify network security attack surface by listing ports status| [Mohit Kumar](https://github.com/mohitkusecurity)| 11/11/2020|
 | [Map Public IPs to Azure Assets](https://github.com/Azure/Azure-Network-Security/tree/master/Cross%20Product/NetSec%20Queries/Mapping%20Public%20IPs%20to%20Azure%20Assets)| Azure Resource Graph query that provides details of all public IPs and the assets associated with them in the selected Azure subscriptions.| [Mohit Kumar](https://github.com/mohitkusecurity)| 09/29/2020|
