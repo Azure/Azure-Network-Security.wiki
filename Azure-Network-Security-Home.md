@@ -10,7 +10,7 @@ Naturally while we are concentrating on these core services, that does not mean 
 
 Get updated about changes by following our GitHub repository. Simply click the Watch button in the upper right corner and select what changes you want to be informed about.
 
-![track for updates](https://github.com/Azure/Azure-Network-Security/blob/master/media/Cross-Product/watch-for-update.png)
+![track for updates](https://github.com/Azure/Azure-Network-Security/blob/master/Cross%20Product/MediaFiles/Cross-Product/watch-for-update.png)
 
 
 ## Contributing to the Network Security community
