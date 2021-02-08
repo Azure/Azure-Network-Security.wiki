@@ -3,7 +3,7 @@
 &nbsp;
 
 <p align="center">
- <img src="https://github.com/Azure/Azure-Network-Security/blob/master/media/Cross-Product/Net-Security-logo.png"> 
+ <img src="https://github.com/Azure/Azure-Network-Security/blob/master/Cross%20Product/MediaFiles/Cross-Product/Net-Security-logo.png"> 
 </p>
 
 &nbsp;
@@ -24,7 +24,7 @@ Get updated about changes by following our GitHub repository. Simply click the W
 &nbsp;
 
 <p align="center">
- <img src="https://github.com/Azure/Azure-Network-Security/blob/master/media/Cross-Product/watch-for-update.png">
+ <img src="https://github.com/Azure/Azure-Network-Security/blob/master/Cross%20Product/MediaFiles/Cross-Product/watch-for-update.png">
 </p>
 &nbsp;
 
@@ -55,7 +55,7 @@ Templates to be submitted for review should generally follow these guidelines:
 
 1. Document in a readme.md file some information on what your artifact will do and provide dependency information if required
 2. Please provide an ARM template that can be deployed with a click using the [**Deploy to Azure**](https://docs.microsoft.com/en-us/azure/azure-resource-manager/templates/deploy-to-azure-button) button. Make sure to include the button as a clickable link to the deployment in your readme.md.
-                   ![Deploy to azure](https://github.com/Azure/Azure-Network-Security/blob/master/media/Cross-Product/deploy-to-azure.svg)  
+                   ![Deploy to azure](https://github.com/Azure/Azure-Network-Security/blob/master/Cross%20Product/MediaFiles/Cross-Product/deploy-to-azure.svg)  
 3. Please make sure your template is generalized, which means that environment-specific information, such as resource group names, locations, storage account names, or subscription IDs should either be provided by the customer, or dynamically generated during the deployment.  
 &nbsp;
 
