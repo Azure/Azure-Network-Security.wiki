@@ -6,7 +6,7 @@ This page is a timeline of useful automation artifacts that have recently been a
 
 ## Acknowledgements
 
-Thank you to all contributors for submitting samples and sharing your artifacts to improve the Azure Network security experience.  
+Thank you to all network security contributors for submitting samples and sharing your artifacts to improve the Network security experience.  
 &nbsp;
 
 ## Recent additions  
