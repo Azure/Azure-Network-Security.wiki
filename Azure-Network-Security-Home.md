@@ -4,6 +4,7 @@
 Azure network security is a set of native services meant to secure cloud and hybrid networks using the Zero Trust approach. This community will provide information on Azure Network Security artifacts: concepts, templates, designs, updates etc. The primary tools we will cover here are Azure Firewall and Firewall Manager, Azure DDoS Protection, and Azure WAF. 
 
 Naturally while we are concentrating on these core services, that does not mean others will not be discussed. Quite the opposite, in fact. Building a secure Azure network can involve a vast array of resources. Expect attention to also be paid to Azure Bastion, Network Watcher, NSGs, as well as core networking components ranging from Route Tables to Virtual WAN.
+For information about our Github repository, go [here](aka.ms/aznetsec)
 
 
 ## Track all changes and stay updated
