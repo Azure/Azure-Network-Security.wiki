@@ -5,6 +5,7 @@ Azure network security is a set of native services meant to secure cloud and hyb
 
 Naturally while we are concentrating on these core services, that does not mean others will not be discussed. Quite the opposite, in fact. Building a secure Azure network can involve a vast array of resources. Expect attention to also be paid to Azure Bastion, Network Watcher, NSGs, as well as core networking components ranging from Route Tables to Virtual WAN.
 For information about our Github repository, go [here](aka.ms/aznetsec)  
+For information about TechCommunity, go [here](aka.ms/aznetsecblog)  
 
 
 ## Track all changes and stay updated
