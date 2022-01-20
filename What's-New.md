@@ -4,6 +4,10 @@
 This page is a timeline of automation artifacts that have recently been added to the Azure Network security repository. For blog posts relating to Azure Network security, please visit the [Azure Network Security Blog](aka.ms/aznetsecblog) 
 &nbsp;
 
+For information about our Github repository, go [here](aka.ms/aznetsec)  
+For information about TechCommunity, go [here](aka.ms/aznetsecblog)  
+
+
 ## Acknowledgements
 
 Thank you to all network security contributors for submitting samples and sharing your artifacts to improve the Network security experience.  
