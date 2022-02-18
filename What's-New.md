@@ -1,8 +1,11 @@
 # What's new in the Azure Network Security GitHub community?  
 
 
-This page is a timeline of useful automation artifacts that have recently been added to the Azure Network security repository. For blog posts relating to Azure Network security, please visit the [Azure Network Security Blog](https://techcommunity.microsoft.com/t5/azure-network-security/bg-p/AzureNetworkSecurityBlog) 
+This page is a timeline of automation artifacts that have recently been added to the Azure Network security repository. For blog posts relating to Azure Network security, please visit the [Azure Network Security Blog](aka.ms/aznetsecblog) 
 &nbsp;
+
+For information about our Github repository, go [here](aka.ms/aznetsec)  
+For information about TechCommunity, go [here](aka.ms/aznetsecblog)  
 
 
 ## Acknowledgements
@@ -17,12 +20,11 @@ Find the latest additions, best practices and interesting techniques, in the tab
 &nbsp;
 
 
-| Artifact	| Description	| Author	| Date |
+| Artifact	| Description	| Author(s)	| Date |
 | :------------------| :-------------------------------------| :-------------------------------------|:-------------------------------------| 
 |||||
-|[Runbook to manage Azure Firewall Back ups](https://github.com/Azure/Azure-Network-Security/tree/master/Azure%20Firewall/Runbook%20-%20Back%20Up%20Azure%20Firewall)|This runbook will help create instantaneous back-up copies of Azure Firewall with the Firewall Policy and when scheduled with an automation account, you can take daily/weekly snapshots and store them in a specified path|[Tobi Otolorin](https://github.com/tobystic)|01/19/2022|
-|[Migrate to Azure Firewall Premium in Secured vWAN hub](https://github.com/Azure/Azure-Network-Security/tree/master/Azure%20Firewall/Script%20-%20Migrate%20to%20Azure%20Firewall%20Premium%20and%20Preserve%20IPs)|This script may be used to migrate Azure firewall from standard SKU to Premium SKU in Secured vWAN hub while preserving the Public IP addresses during the migration process|[Tobi Otolorin](https://github.com/tobystic)|11/04/2021|
-|[Azure Network Security Lab Environment Deployment Template v2.1](https://github.com/Azure/Azure-Network-Security/tree/master/Lab%20Templates/Lab%20Template%20-%20NetSec%20Demo%20Lab)|Update to the demo lab to test Azure Network Security components including the new Azure Firewall Premium. If you are looking to test out a migration, please use the old lab with Azure firewall standard|[Tobi Otolorin](https://github.com/tobystic)|10/28/2021|
+|[View Protected IPs Tool](https://github.com/Azure/Azure-Network-Security/tree/master/Azure%20DDoS%20Protection/Script%20-%20View%20Protected%20Public%20IPs%20tool)|This script will generate a CSV file containing the DDoS protection standard information for each Public IP Address in your subscription|[Camila Martins](https://github.com/ccmartins), [Corey Callaway](https://github.com/cocallaw)|2/16/2022|
+|[Azure Network Security Lab Environment Deployment Template v2.1](https://github.com/Azure/Azure-Network-Security/tree/master/Lab%20Templates/Lab%20Template%20-%20NetSec%20Demo%20Lab)|Update to the demo lab to test Azure Network Security components including the new Azure Firewall Premium. If you are looking to test out a migration, please use the old lab with Azure firewall standard.|[Tobi Otolorin](https://github.com/tobystic)|10/28/2021|
 |[Workbook - AppGw WAF Triage Workbook](https://github.com/Azure/Azure-Network-Security/tree/master/Azure%20WAF/Workbook%20-%20AppGw%20WAF%20Triage%20Workbook)|This workbook visualizes Application Gateway WAF rule violations and helps with triaging the violations in order to facilitate tuning the WAF against valid traffic|[Christof Claessens](https://github.com/xstof)|09/24/2021|
 |[Network Security Dashboard for Security Center](https://github.com/Azure/Azure-Security-Center/tree/main/Workbooks/Network%20Security%20Dashboard)|Network security dashboard for Security Center provides you a unified view and full visibility to your network security and networking resources in Azure|[Mohit Kumar](https://github.com/mohitkusecurity), [Lior Arviv](https://github.com/liorarviv)|08/24/2021|
 |[Firewall as DNS Proxy in Hub & Spoke topology](https://github.com/Azure/Azure-Network-Security/tree/master/Azure%20Firewall/Template%20-%20Azure%20Firewall%20as%20a%20DNS%20Proxy%20in%20Hub%20and%20Spoke%20topology)| DNS proxy puts Azure Firewall in the path of the client requests to avoid inconsistency. You can enable DNS proxy in Azure Firewall and Firewall Policy settings|[Paolo Salvatori](https://github.com/paolosalvatori)|4/19/2021|
