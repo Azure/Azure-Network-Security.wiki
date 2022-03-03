@@ -1,8 +1,12 @@
 # What's new in the Azure Network Security GitHub community?  
 
 
-This page is a timeline of useful automation artifacts that have recently been added to the Azure Network security repository. For blog posts relating to Azure Network security, please visit the [Azure Network Security Blog](https://techcommunity.microsoft.com/t5/azure-network-security/bg-p/AzureNetworkSecurityBlog) 
+This page is a timeline of automation artifacts that have recently been added to the Azure Network security repository. For blog posts relating to Azure Network security, please visit the [Azure Network Security Blog](aka.ms/aznetsecblog) 
 &nbsp;
+
+For information about our Github repository, go [here](aka.ms/aznetsec)  
+For information about TechCommunity, go [here](aka.ms/aznetsecblog)  
+
 
 ## Acknowledgements
 
@@ -16,9 +20,12 @@ Find the latest additions, best practices and interesting techniques, in the tab
 &nbsp;
 
 
-| Artifact	| Description	| Author	| Date |
+| Artifact	| Description	| Author(s)	| Date |
 | :------------------| :-------------------------------------| :-------------------------------------|:-------------------------------------| 
 |||||
+|[Create alerts for traffic anomalies with Azure WAF](https://github.com/Azure/Azure-Network-Security/tree/master/Azure%20WAF/Alert%20-%20Process%20AFD%20Alerts)|Detect traffic anomalies and auto-mitigate spikes with Azure WAF on Microsoft Azure Front Door|[Sushant Singh](https://github.com/SushantMsft)|02/28/2022|
+|[View Protected IPs Tool](https://github.com/Azure/Azure-Network-Security/tree/master/Azure%20DDoS%20Protection/Script%20-%20View%20Protected%20Public%20IPs%20tool)|This script will generate a CSV file containing the DDoS protection standard information for each Public IP Address in your subscription|[Camila Martins](https://github.com/ccmartins), [Corey Callaway](https://github.com/cocallaw)|2/16/2022|
+|[Runbook to manage Azure Firewall Back ups](https://github.com/Azure/Azure-Network-Security/tree/master/Azure%20Firewall/Runbook%20-%20Back%20Up%20Azure%20Firewall)|Run back-ups and create schedules/task for your Azure Firewall. Follow the tutorial in our [TechCommunity Blogpost](https://techcommunity.microsoft.com/t5/azure-network-security-blog/runbook-to-manage-azure-firewall-back-ups/ba-p/3066035) for more information on how this script works|[Tobi Otolorin](https://github.com/tobystic)|01/19/2022|
 |[Azure Network Security Lab Environment Deployment Template v2.1](https://github.com/Azure/Azure-Network-Security/tree/master/Lab%20Templates/Lab%20Template%20-%20NetSec%20Demo%20Lab)|Update to the demo lab to test Azure Network Security components including the new Azure Firewall Premium. If you are looking to test out a migration, please use the old lab with Azure firewall standard.|[Tobi Otolorin](https://github.com/tobystic)|10/28/2021|
 |[Workbook - AppGw WAF Triage Workbook](https://github.com/Azure/Azure-Network-Security/tree/master/Azure%20WAF/Workbook%20-%20AppGw%20WAF%20Triage%20Workbook)|This workbook visualizes Application Gateway WAF rule violations and helps with triaging the violations in order to facilitate tuning the WAF against valid traffic|[Christof Claessens](https://github.com/xstof)|09/24/2021|
 |[Network Security Dashboard for Security Center](https://github.com/Azure/Azure-Security-Center/tree/main/Workbooks/Network%20Security%20Dashboard)|Network security dashboard for Security Center provides you a unified view and full visibility to your network security and networking resources in Azure|[Mohit Kumar](https://github.com/mohitkusecurity), [Lior Arviv](https://github.com/liorarviv)|08/24/2021|
